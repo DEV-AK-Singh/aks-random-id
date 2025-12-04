@@ -1,0 +1,24 @@
+{
+  "name": "aks-random-id",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "Generate short random IDs and UUIDs",
+  "keywords": [
+    "random",
+    "id",
+    "uuid",
+    "hash"
+  ],
+  "author": "Abhishek Singh",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "crypto": "^1.0.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DEV-AK-Singh/aks-random-id.git"
+  }
+}
